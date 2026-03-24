@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites Restaurant</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f8f8f8;
+        }
+        header {
+            background-color: #d35400;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #f39c12;
+        }
+        .hero {
+            background: url('https://via.placeholder.com/1200x400') no-repeat center;
+            background-size: cover;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .section {
+            padding: 40px;
+            text-align: center;
+        }
+        .menu-item {
+            background: white;
+            margin: 10px auto;
+            padding: 15px;
+            width: 60%;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Delicious Bites</h1>
+    <p>Your favorite local restaurant</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Welcome to Delicious Bites</h2>
+    <p>Fresh food, great taste!</p>
+</section>
+
+<section class="section" id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-item">
+        <h3>Grilled Chicken</h3>
+        <p>KSh 850</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>Beef Burger</h3>
+        <p>KSh 650</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>Vegetable Salad</h3>
+        <p>KSh 500</p>
+    </div>
+
+</section>
+
+<section class="section" id="about">
+    <h2>About Us</h2>
+    <p>We serve fresh and delicious meals made with love. Visit us for a great dining experience.</p>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@deliciousbites.com</p>
+    <p>Phone: +254 700 000000</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Delicious Bites Restaurant</p>
+</footer>
+
+</body>
+</html>
